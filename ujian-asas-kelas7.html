@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASAS Kelas 7 – Ujian Online</title>
+<style>
+:root{--p:#0e7490;--pd:#155e75;--pl:#e6f4f8;--bg:#f1f5f8;--t:#1e293b;--m:#64748b;--b:#d9e2ea;--ok:#15803d;--no:#b91c1c;--wn:#b45309}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--t);line-height:1.55;-webkit-tap-highlight-color:transparent}
+.w{max-width:980px;margin:0 auto;padding:14px}
+.card{background:#fff;border:1px solid var(--b);border-radius:12px;padding:16px;margin-bottom:12px}
+h1{font-size:1.45rem;margin:0 0 4px}h2{font-size:1.1rem;margin:0 0 10px}
+.m{color:var(--m);font-size:.9rem}
+button{font:inherit;cursor:pointer}
+.btn{background:var(--p);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-weight:600}
+.btn:active{background:var(--pd)}.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn.g{background:#fff;color:var(--p);border:1.5px solid var(--p)}
+.btn.r{background:var(--no)}
+input,select,textarea{width:100%;padding:12px;border:1px solid #c5d0da;border-radius:10px;font:inherit;background:#fff;color:var(--t)}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid var(--p);outline-offset:1px}
+label{display:block;font-weight:600;margin:12px 0 4px;font-size:.92rem}
+.row{display:grid;gap:10px}
+@media(min-width:600px){.row.c2{grid-template-columns:1fr 1fr}}
+.sc{text-align:left;background:#fff;border:2px solid var(--b);border-radius:12px;padding:14px;color:var(--t)}
+.sc.on{border-color:var(--p);background:var(--pl)}
+.sc b{display:block;font-size:1.05rem}
+.err{color:var(--no);font-size:.9rem;min-height:1.3em;margin-top:8px}
+ul.r{margin:6px 0 0;padding-left:20px}ul.r li{margin:3px 0}
+.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--b)}
+.tb{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:9px;padding-bottom:9px}
+.tm{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.25rem;background:var(--pl);color:var(--pd);padding:6px 12px;border-radius:10px}
+.tm.low{background:#fee2e2;color:var(--no)}
+.pb{height:4px;background:var(--b)}.pb i{display:block;height:100%;background:var(--p)}
+.ex{display:grid;gap:12px;align-items:start}
+@media(min-width:820px){.ex{grid-template-columns:1fr 290px}.side{position:sticky;top:78px}}
+.q{font-size:1.05rem;margin:8px 0 12px;white-space:pre-line}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;padding:12px;margin:8px 0;border:1.5px solid var(--b);border-radius:10px;background:#fff;color:var(--t)}
+.opt span{flex:none;width:28px;height:28px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.opt.on{border-color:var(--p);background:var(--pl)}.opt.on span{background:var(--p);color:#fff}
+textarea{min-height:170px;resize:vertical}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.n{height:40px;border:1px solid var(--b);border-radius:8px;background:#fff;font-weight:600;color:var(--m)}
+.n.a{background:#dcfce7;border-color:#4ade80;color:var(--ok)}
+.n.cur{outline:2.5px solid var(--p);outline-offset:1px}
+.lg{display:flex;gap:14px;font-size:.82rem;color:var(--m);margin:10px 0 12px;flex-wrap:wrap}
+.lg i{display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid var(--b);vertical-align:-1px;margin-right:4px}
+.md{position:fixed;inset:0;background:#0f172a99;display:grid;place-items:center;padding:16px;z-index:20}
+.md .card{max-width:420px;width:100%;margin:0}
+.st{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:10px 0}
+@media(min-width:600px){.st{grid-template-columns:repeat(4,1fr)}}
+.st div{background:var(--bg);border-radius:10px;padding:10px;text-align:center}
+.st b{display:block;font-size:1.4rem}
+.big{text-align:center;padding:18px 10px;background:var(--pl);border-radius:12px;margin:12px 0}
+.big b{font-size:3rem;line-height:1.1;color:var(--pd)}
+table{width:100%;border-collapse:collapse}td{padding:7px 0;border-bottom:1px solid var(--b);vertical-align:top}td:first-child{color:var(--m);width:46%}
+details{border-top:1px solid var(--b);padding:8px 0}summary{cursor:pointer;font-weight:600}
+.ky{background:#f0fdf4;border-left:3px solid var(--ok);padding:8px 10px;border-radius:6px;margin:6px 0;white-space:pre-line;font-size:.92rem}
+.as{background:var(--bg);padding:8px 10px;border-radius:6px;margin:6px 0;white-space:pre-wrap;font-size:.92rem}
+.gd{background:#fffbeb;border-left:3px solid var(--wn);padding:8px 10px;border-radius:6px;margin:6px 0;font-size:.92rem}
+.bd{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8rem;font-weight:600}
+.bd.ok{background:#dcfce7;color:var(--ok)}.bd.no{background:#fee2e2;color:var(--no)}.bd.kk{background:#fef3c7;color:var(--wn)}
+.rv{padding:10px 0;border-bottom:1px solid var(--b);font-size:.93rem}
+.rv p{margin:2px 0;white-space:pre-line}
+select.sk{width:auto;padding:8px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* ============ BANK SOAL ============ */
+/* Format PG: [pertanyaan, jawaban benar, salah1, salah2, salah3]. Posisi kunci diacak otomatis & konsisten. */
+/* Format uraian: [pertanyaan, kunci jawaban, pedoman penilaian] (maks. 4 poin per soal) */
+const SUBJ={
+en:{n:"Bahasa Inggris",d:120,
+mc:[
+["“How are you?”\n“____, thank you.”","I’m fine","See you later","Good night","Nice to meet you"],
+["“Nice to meet you.”\n“____”","Nice to meet you, too.","Goodbye.","I’m sorry.","You’re welcome."],
+["My name ____ Rina.","is","am","are","be"],
+["I ____ twelve years old.","am","is","are","be"],
+["They ____ my classmates.","are","is","am","be"],
+["Which greeting do we say before going to bed?","Good night","Good morning","Good afternoon","Good evening"],
+["“____ is your hobby?” – “Reading books.”","What","Where","Who","When"],
+["I live ____ Yogyakarta.","in","on","to","by"],
+["What is the plural of “box”?","boxes","boxs","boxies","boxen"],
+["What is the plural of “child”?","children","childs","childes","childrens"],
+["This is ____ umbrella.","an","a","the","some"],
+["____ are my shoes. They are here, near me.","These","This","That","It"],
+["My father’s sister is my ____.","aunt","uncle","cousin","grandmother"],
+["My mother’s mother is my ____.","grandmother","aunt","sister","daughter"],
+["How do we write “40” in words?","Forty","Fourty","Fortie","Fourteen"],
+["The day after Monday is ____.","Tuesday","Sunday","Wednesday","Saturday"],
+["The first month of the year is ____.","January","December","February","March"],
+["How do we read 07.30?","It is half past seven.","It is half to seven.","It is a quarter past seven.","It is seven past thirty."],
+["How do we read 09.15?","It is a quarter past nine.","It is a quarter to nine.","It is half past nine.","It is nine to fifteen."],
+["She ____ to school every day.","goes","go","going","gone"],
+["My brother ____ football on Sundays.","plays","play","playing","played"],
+["They ____ not like spicy food.","do","does","are","is"],
+["____ your father work in a bank?","Does","Do","Is","Are"],
+["Tom sits between Ani and Budi. Tom is ____ Ani and Budi.","between","behind","under","above"],
+["There ____ three chairs in the room.","are","is","am","be"],
+["There ____ a whiteboard in our classroom.","is","are","am","be"],
+["Dina and Rani are my friends. ____ house is near my school.","Their","Your","My","His"],
+["Rina and I are friends. ____ are in class 7A.","We","They","You","She"],
+["“____ is the library?” – “It’s next to the canteen.”","Where","Who","When","What"],
+["“____ is your English teacher?” – “Mr. Budi.”","Who","Where","When","How many"],
+["“____ books do you have?” – “Five.”","How many","How much","What","Who"],
+["I ____ swim. I learned it when I was five.","can","am","do","is"],
+["A descriptive text is used to ____.","describe a person, an animal, or a thing","tell a past event","ask for directions","persuade readers"],
+["Read the text.\n“Dodi is my brother. He is tall and thin. He has short black hair.”\nWhat does Dodi look like?","He is tall and thin with short black hair.","He is short and fat with long hair.","He is tall with curly brown hair.","He is fat with short black hair."],
+["What is the opposite of “big”?","small","tall","wide","heavy"],
+["What is the opposite of “hot”?","cold","wet","dirty","slow"],
+["Which one is a fruit?","Mango","Carrot","Cabbage","Potato"],
+["A ruler is used to ____.","measure length","erase mistakes","cut paper","sharpen pencils"],
+["“Excuse me, may I come in?”\nThe teacher answers, “____”","Yes, please come in.","No, thank you.","I’m fine.","Good luck."],
+["Which word is spelled correctly?","Beautiful","Beatiful","Beautifull","Butiful"]
+],
+es:[
+["Write a self-introduction of 4 sentences. Include your name, age, address, and hobby.","Contoh:\nMy name is Rina. I am twelve years old. I live in Sleman. My hobby is reading books.","Skor 0–4. Setiap kalimat benar (isi sesuai: nama, usia, alamat, hobi; tata bahasa dan ejaan tepat) = 1 poin. Jika ada kesalahan kecil, kurangi 0,5 poin per kalimat."],
+["Translate into English:\n“Ibu saya seorang guru. Dia bekerja di sekolah.”","My mother is a teacher. She works at a school.","Skor 0–4. Kalimat 1: “My mother is a teacher” (2 poin: is/a teacher). Kalimat 2: “She works at a school” (2 poin: She, works dengan -s, at a school). Kesalahan ejaan kecil: -0,5."],
+["Describe your best friend in 3–4 sentences. Write about his/her appearance and character.","Contoh:\nMy best friend is Dewi. She is tall and slim. She has long black hair. She is kind and friendly.","Skor 0–4. Ada 3–4 kalimat deskriptif (1 poin); menyebut ciri fisik (1 poin); menyebut sifat (1 poin); tata bahasa be/have tepat (1 poin)."],
+["Write 4 sentences about your daily activities using the simple present tense.","Contoh:\nI get up at five o’clock. I take a bath at half past five. I go to school by bike. My mother cooks dinner every night.","Skor 0–4. Setiap kalimat dengan simple present benar (kata kerja tepat, ada -s/-es untuk he/she/it bila perlu) = 1 poin."],
+["Look around your classroom. Write 4 sentences using “There is” or “There are”.","Contoh:\nThere is a whiteboard in my classroom. There are thirty chairs. There is a clock on the wall. There are two windows.","Skor 0–4. Setiap kalimat benar (penggunaan there is/there are sesuai benda tunggal/jamak) = 1 poin."]
+]},
+jw:{n:"Bahasa Jawa",d:90,
+mc:[
+["Unggah-ungguh basa yaiku …","tata krama basa miturut lawan wicara lan kahanan","paugeran nulis aksara Jawa","jinising tembang macapat","jenis-jenis wayang"],
+["Basa ngoko digunakake nalika guneman karo …","kanca sing wis akrab","bapak ibu guru","pak lurah","tamu sing dikurmati"],
+["Basa krama digunakake nalika guneman karo …","wong sing luwih tuwa utawa dikurmati","kanca sak kelas","adhi sing isih cilik","kanca dolan"],
+["Ukara “Aku arep mangan sega.” yen diowahi dadi basa krama (kanggo awake dhewe) yaiku …","Kula badhe nedha sekul.","Kula arep mangan sega.","Kula badhe dhahar sekul.","Aku badhe nedha sekul."],
+["Krama inggil saka tembung “mangan” kanggo wong liya sing dihormati yaiku …","dhahar","nedha","maem","madhang"],
+["Krama inggil saka tembung “turu” yaiku …","sare","tilem","guling","tilar"],
+["Geguritan yaiku …","karya sastra Jawa modern awujud puisi bebas","crita cekak","tembang macapat","dialog ing sandiwara"],
+["Tembung “aku” ing basa krama yaiku …","kula","dalem","panjenengan","dheweke"],
+["Tembung “kowe” ing basa krama inggil yaiku …","panjenengan","sampeyan","kula","dheweke"],
+["Kosok balene tembung “dhuwur” yaiku …","cendhek","gedhe","dawa","amba"],
+["Kosok balene tembung “resik” yaiku …","reged","apik","wangi","bening"],
+["Kosok balene tembung “anyar” yaiku …","lawas","apik","gedhe","enak"],
+["Kosok balene tembung “adoh” yaiku …","cedhak","dhuwur","sepi","kandel"],
+["Kosok balene tembung “ngarep” yaiku …","mburi","jero","tengah","njaba"],
+["Paribasan “Adhang-adhang tetesing embun” tegese …","ngarep-arep barang sing ora mesthi kelakon","nyambut gawe kanthi tenanan","tulung-tinulung marang sapadha-padha","wong sing pinter banget"],
+["Paribasan “Becik ketitik ala ketara” tegese …","tumindak becik lan ala bakal katon ing tembe mburi","wong becik pasti sugih","wong ala mesthi dipenjara","wong kudu tansah ngati-ati"],
+["Paribasan “Ngundhuh wohing pakarti” tegese …","nampa asil saka tumindake dhewe","ngundhuh woh-wohan ing kebon","golek pakaryan","nyuwun pangapura"],
+["Paribasan sing nggambarake pentinge kerukunan yaiku …","Rukun agawe santosa","Kebo nusu gudel","Asu gedhe menang kerahe","Adigang adigung adiguna"],
+["Paribasan “Kebo nusu gudel” tegese …","wong tuwa sing sinau utawa manut marang wong enom","kebo lagi nyusoni gudel","kebo lan gudel dolanan bareng","wong tuwa sing nyusoni anak"],
+["Tembang dolanan “Gundhul-gundhul Pacul” ngandhut piwulang …","wong dadi pimpinan aja gumunggung lan kudu tanggung jawab","wong kudu sregep sinau","kudu ngajeni wong tuwa","aja nyolong barang liyan"],
+["Tembang dolanan “Lir-ilir” kaprah diarani anggitane …","Sunan Kalijaga","Sunan Drajat","R.A. Kartini","Ki Hajar Dewantara"],
+["Tembang dolanan sing nyritakake wulan padhang (purnama) yaiku …","Padhang Bulan","Gundhul Pacul","Jaranan","Sluku-sluku Bathok"],
+["Tembang dolanan umume nganggo basa …","ngoko sing prasaja","krama inggil","basa Indonesia","basa Arab"],
+["Kang kalebu ciri tembang dolanan yaiku …","tembunge prasaja lan gampang ditembangake","nganggo basa kawi","namung kanggo wong tuwa","namung dilagokake ing keraton"],
+["Aksara Jawa carakan nduweni aksara nglegena cacahe …","20","10","30","15"],
+["Urutan aksara Jawa sawise “ha na ca ra ka” yaiku …","da ta sa wa la","pa dha ja ya nya","ma ga ba tha nga","ta sa wa la pa"],
+["Fungsi pasangan ing aksara Jawa yaiku …","mateni swara “a” ing aksara sadurunge","nggawe swara “i”","nuduhake angka","nuduhake tandha pungkasan ukara"],
+["Sandhangan wulu ngowahi swara “a” dadi …","i","u","e","o"],
+["Sandhangan suku ngowahi swara “a” dadi …","u","i","e","o"],
+["Sandhangan taling tarung nuwuhake swara …","o","e","ê (pepet)","i"],
+["Sandhangan layar nduweni swara …","-r ing pungkasaning wanda","-ng","-h","-i"],
+["Sandhangan cecak nduweni swara …","-ng","-r","-h","-u"],
+["Sandhangan wignyan nduweni swara …","-h","-ng","-r","-a"],
+["Sandhangan pepet ngowahi swara “a” dadi …","ê (e pepet)","i","u","o"],
+["Tembung “meja” kalebu tembung …","aran (jeneng)","kriya","kahanan","wilangan"],
+["Tembung “omah-omah” kalebu tembung …","dwilingga (rangkep)","camboran","wancah","lamba"],
+["Tembung “dawa tangan” tegese …","seneng nyolong","tangane dawa","seneng nulungi","pinter nggambar"],
+["Ukara “Aku mangan sega.” kalebu basa …","ngoko lugu","krama lugu","krama alus","ngoko alus"],
+["Ukara sing nganggo basa krama alus kanthi bener yaiku …","Bapak badhe tindak dhateng peken.","Bapak arep lunga menyang pasar.","Bapak badhe kesah dhateng peken.","Bapak arep tindak menyang pasar."],
+["Cerkak minangka singkatan saka …","carita cekak","cerita kakak","carita kuna","cerita kandha"]
+],
+es:[
+["Terjemahna menyang basa krama alus:\n“Bapak lunga menyang kantor numpak montor.”","Bapak tindak dhateng kantor nitih motor.","Skor 0–4. Tembung “tindak” (1), “dhateng” (1), “nitih” (1), ukara runtut lan ejaan bener (1)."],
+["Tulisen 3 ukara nganggo basa ngoko lugu bab kegiyatanmu saben esuk.","Conto:\nAku tangi jam lima. Aku adus banjur sarapan. Aku mangkat sekolah numpak pit.","Skor 0–4. Telung ukara nganggo ngoko lugu lan isi cocog (3 poin, @1); ejaan lan tembung bener (1 poin)."],
+["Jelasna tegese paribasan “Aja adigang, adigung, adiguna” lan gawenen 1 ukara nganggo paribasan kasebut.","Tegese: aja gumunggung marang kekuwatan, pangkat/kaluhuran, lan kapinteran sing diduweni.\nConto ukara: Wong sing pinter kudu eling, aja adigang, adigung, adiguna.","Skor 0–4. Tegese bener (2 poin); ukara nganggo paribasan bener lan cocog (2 poin)."],
+["Tulisen kosok balene tembung:\n1. gedhe\n2. abot\n3. tuwa\n4. peteng","1. cilik\n2. entheng\n3. enom\n4. padhang","Skor 0–4. Saben tembung bener = 1 poin."],
+["Sebutna 2 judhul tembang dolanan lan terangna piwulang saka salah sijine.","Conto:\nTembang dolanan: Gundhul-gundhul Pacul lan Lir-ilir.\nPiwulang Gundhul-gundhul Pacul: wong dadi pimpinan aja gumunggung lan kudu tanggung jawab.","Skor 0–4. Loro judhul tembang dolanan bener (2 poin, @1); piwulang bener lan cocog karo tembange (2 poin)."]
+]}
+};
+
+/* ============ STATE ============ */
+const $=s=>document.querySelector(s),
+esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),
+p2=n=>String(n).padStart(2,'0'),L="ABCD",KEY='asas7_state';
+let S=null,sel=null,T=null,M=[];
+
+const fmt=s=>`${Math.floor(s/3600)}:${p2(Math.floor(s/60)%60)}:${p2(s%60)}`;
+const dur=s=>`${Math.floor(s/60)} menit ${s%60} detik`;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function build(k){M=SUBJ[k].mc.map((r,i)=>{const p=(i*3+(i>>2))%4,o=r.slice(2);o.splice(p,0,r[1]);return{q:r[0],o,k:p}})}
+const isDone=i=>i<40?S.a[i]!==undefined:(S.a[i]||'').trim()!=='';
+
+/* ============ BERANDA ============ */
+function home(){
+  sel=null;S=null;
+  $('#app').innerHTML=`<div class="w" style="max-width:640px">
+  <div class="card" style="margin-top:8px">
+    <h1>Asesmen Sumatif Akhir Semester</h1>
+    <div class="m">Kelas 7 SMP · Ujian Online</div>
+    <label>Pilih mata pelajaran</label>
+    <div class="row c2">
+      <button class="sc" data-k="en" onclick="choose('en')"><b>Bahasa Inggris</b><span class="m">45 soal · 120 menit</span></button>
+      <button class="sc" data-k="jw" onclick="choose('jw')"><b>Bahasa Jawa</b><span class="m">45 soal · 90 menit</span></button>
+    </div>
+    <label for="nm">Nama lengkap</label><input id="nm" autocomplete="off" placeholder="Nama peserta">
+    <label for="kl">Kelas</label><input id="kl" autocomplete="off" placeholder="Contoh: 7A">
+    <div class="err" id="er"></div>
+    <button class="btn" style="width:100%" onclick="start()">Mulai ujian</button>
+  </div>
+  <div class="card"><h2>Petunjuk</h2><ul class="r m">
+    <li>40 soal pilihan ganda (2 poin) dan 5 soal uraian (maks. 20 poin).</li>
+    <li>Timer berjalan otomatis; ujian dikumpulkan sendiri saat waktu habis.</li>
+    <li>Jawaban dapat diubah selama ujian, tetapi tidak setelah dikumpulkan.</li>
+    <li>Jawaban tersimpan di perangkat, sehingga aman jika halaman tidak sengaja dimuat ulang.</li>
+  </ul></div></div>`;
+}
+function choose(k){sel=k;document.querySelectorAll('.sc').forEach(e=>e.classList.toggle('on',e.dataset.k===k));$('#er').textContent=''}
+function start(){
+  const n=$('#nm').value.trim(),k=$('#kl').value.trim();
+  if(!sel)return $('#er').textContent='Pilih mata pelajaran terlebih dahulu.';
+  if(n.length<2)return $('#er').textContent='Isi nama lengkap.';
+  if(!k)return $('#er').textContent='Isi kelas.';
+  const t=Date.now();
+  S={sub:sel,nama:n,kls:k,start:t,end:t+SUBJ[sel].d*60000,a:{},i:0,done:false,sc:[0,0,0,0,0]};
+  build(sel);save();exam();T=setInterval(tick,1000);tick();
+}
+
+/* ============ UJIAN ============ */
+function exam(){
+  const i=S.i,mc=i<40,sj=SUBJ[S.sub];let q;
+  if(mc){q=`<p class="q">${esc(M[i].q)}</p>`+M[i].o.map((o,j)=>`<button class="opt ${S.a[i]===j?'on':''}" onclick="pick(${j})"><span>${L[j]}</span><div>${esc(o)}</div></button>`).join('')}
+  else q=`<p class="q">${esc(sj.es[i-40][0])}</p><textarea id="ta" placeholder="Tulis jawabanmu di sini…" oninput="typed(this.value)">${esc(S.a[i]||'')}</textarea>`;
+  const cnt=Object.keys(S.a).filter(k=>isDone(+k)).length;
+  $('#app').innerHTML=`<div class="top"><div class="w tb"><div><b>${sj.n}</b><div class="m">${esc(S.nama)} · ${esc(S.kls)}</div></div><div id="tm" class="tm">--:--:--</div></div><div class="pb"><i id="pg" style="width:${cnt/45*100}%"></i></div></div>
+  <div class="w ex"><div>
+    <div class="card"><div class="m">Soal ${i+1} dari 45 · ${mc?'Pilihan ganda':'Uraian (maks. 4 poin)'}</div>${q}
+      <div class="nav"><button class="btn g" onclick="go(${i-1})" ${i===0?'disabled':''}>Sebelumnya</button>
+      ${i===44?`<button class="btn" onclick="ask()">Kumpulkan</button>`:`<button class="btn" onclick="go(${i+1})">Berikutnya</button>`}</div>
+    </div></div>
+    <div class="side card"><h2>Nomor soal</h2><div class="grid" id="gr"></div>
+      <div class="lg"><span><i style="background:#dcfce7;border-color:#4ade80"></i>Dijawab</span><span><i></i>Belum</span><span><i style="outline:2px solid var(--p)"></i>Sekarang</span></div>
+      <div class="m" id="sm"></div><button class="btn r" style="width:100%;margin-top:10px" onclick="ask()">Kumpulkan jawaban</button>
+    </div></div>`;
+  grid();tick();
+}
+function grid(){
+  let h='',c=0;for(let n=0;n<45;n++){const d=isDone(n);if(d)c++;h+=`<button class="n ${d?'a':''} ${n===S.i?'cur':''}" onclick="go(${n})">${n+1}</button>`}
+  $('#gr').innerHTML=h;$('#sm').textContent=`Terjawab ${c} dari 45 soal`;$('#pg').style.width=c/45*100+'%';
+}
+function pick(j){if(S.done)return;if(S.a[S.i]===j)delete S.a[S.i];else S.a[S.i]=j;save();exam()}
+function typed(v){if(S.done)return;S.a[S.i]=v;save();grid()}
+function go(n){if(S.done||n<0||n>44)return;S.i=n;save();exam();scrollTo(0,0)}
+function tick(){
+  if(!S||S.done)return;
+  const r=Math.max(0,Math.round((S.end-Date.now())/1000)),e=$('#tm');
+  if(e){e.textContent=fmt(r);e.classList.toggle('low',r<300)}
+  if(r<=0)fin(true);
+}
+function ask(){
+  const c=Object.keys(S.a).filter(k=>isDone(+k)).length,k=45-c;
+  const m=document.createElement('div');m.className='md';m.id='mod';
+  m.innerHTML=`<div class="card"><h2>Kumpulkan jawaban?</h2><p>Terjawab <b>${c}</b> soal${k?`, masih <b style="color:var(--no)">${k}</b> soal belum dijawab`:''}.</p><p class="m">Setelah dikumpulkan, jawaban tidak dapat diubah lagi.</p>
+  <div class="nav"><button class="btn g" onclick="$('#mod').remove()">Periksa lagi</button><button class="btn r" onclick="fin(false)">Ya, kumpulkan</button></div></div>`;
+  document.body.appendChild(m);
+}
+
+/* ============ PENGUMPULAN & HASIL ============ */
+function fin(auto){
+  if(S.done)return;clearInterval(T);
+  S.done=true;S.auto=!!auto;S.fin=Math.min(Date.now(),S.end);save();
+  const m=$('#mod');if(m)m.remove();
+  result();scrollTo(0,0);
+}
+function predikat(n){return n>=90?['A','Sangat Baik']:n>=80?['B','Baik']:n>=70?['C','Cukup']:['D','Perlu Bimbingan']}
+function result(){
+  build(S.sub);const sj=SUBJ[S.sub];let b=0,s=0,k=0;
+  M.forEach((m,i)=>{const a=S.a[i];a===undefined?k++:a===m.k?b++:s++});
+  S.pg=b*2;
+  const ut=[0,1,2,3,4].filter(j=>(S.a[40+j]||'').trim()).length;
+  const rv=M.map((m,i)=>{const a=S.a[i],st=a===undefined?'kk':a===m.k?'ok':'no';
+    return`<div class="rv"><b>${i+1}.</b> <span class="bd ${st}">${st==='ok'?'Benar':st==='no'?'Salah':'Kosong'}</span><p>${esc(m.q)}</p>
+    <p class="m">Jawabanmu: ${a===undefined?'–':L[a]+'. '+esc(m.o[a])}<br>Kunci: <b>${L[m.k]}. ${esc(m.o[m.k])}</b></p></div>`}).join('');
+  const es=sj.es.map((e,j)=>`<details ${j===0?'open':''}><summary>Uraian ${j+1}</summary><p style="white-space:pre-line">${esc(e[0])}</p>
+    <div class="m">Jawaban peserta:</div><div class="as">${(S.a[40+j]||'').trim()?esc(S.a[40+j]):'<i>(tidak dijawab)</i>'}</div>
+    <div class="m">Kunci jawaban:</div><div class="ky">${esc(e[1])}</div>
+    <div class="m">Pedoman penilaian:</div><div class="gd">${esc(e[2])}</div>
+    <label style="display:flex;align-items:center;gap:10px">Skor uraian (0–4):
+    <select class="sk" onchange="score(${j},this.value)">${[0,0.5,1,1.5,2,2.5,3,3.5,4].map(v=>`<option ${+S.sc[j]===v?'selected':''}>${v}</option>`).join('')}</select></label></details>`).join('');
+  $('#app').innerHTML=`<div class="w" style="max-width:720px"><div class="card" style="margin-top:8px">
+    <h1>Hasil Ujian</h1><div class="m">${S.auto?'Waktu habis – jawaban dikumpulkan otomatis.':'Jawaban berhasil dikumpulkan.'}</div>
+    <div class="big"><div class="m">Nilai akhir</div><b id="na"></b><div id="pd" style="font-weight:600"></div></div>
+    <table>
+      <tr><td>Nama peserta</td><td>${esc(S.nama)} (Kelas ${esc(S.kls)})</td></tr>
+      <tr><td>Mata pelajaran</td><td>${sj.n}</td></tr>
+      <tr><td>Durasi pengerjaan</td><td>${dur(Math.round((S.fin-S.start)/1000))} (dari ${sj.d} menit)</td></tr>
+      <tr><td>Nilai pilihan ganda</td><td><b>${S.pg}</b> / 80</td></tr>
+      <tr><td>Nilai uraian</td><td><b id="nu"></b> / 20</td></tr>
+      <tr><td>Predikat</td><td id="pd2"></td></tr>
+    </table>
+    <div class="st"><div><b style="color:var(--ok)">${b}</b>Benar</div><div><b style="color:var(--no)">${s}</b>Salah</div><div><b style="color:var(--wn)">${k}</b>Kosong</div><div><b>${ut}/5</b>Uraian dijawab</div></div>
+    <div class="m">Benar/salah/kosong dihitung dari 40 soal pilihan ganda.</div>
+  </div>
+  <div class="card"><h2>Pemeriksaan uraian</h2><div class="m" style="margin-bottom:6px">Soal uraian diperiksa oleh guru. Pilih skor tiap soal berdasarkan kunci dan pedoman; nilai akhir akan dihitung ulang otomatis.</div>${es}</div>
+  <div class="card"><h2>Pembahasan pilihan ganda</h2>${rv}</div>
+  <button class="btn" style="width:100%;margin-bottom:24px" onclick="reset()">Kembali ke beranda</button></div>`;
+  upd();
+}
+function score(j,v){S.sc[j]=+v;save();upd()}
+function upd(){
+  const u=S.sc.reduce((x,y)=>x+(+y||0),0),f=S.pg+u,p=predikat(f);
+  $('#nu').textContent=u;$('#na').textContent=f;
+  $('#pd').textContent=`Predikat ${p[0]} – ${p[1]}`;$('#pd2').innerHTML=`<b>${p[0]}</b> – ${p[1]}`;
+}
+function reset(){try{localStorage.removeItem(KEY)}catch(e){}home()}
+
+/* ============ MULAI ============ */
+(function(){
+  let r=null;try{r=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+  if(r&&r.sub&&SUBJ[r.sub]){
+    S=r;build(S.sub);
+    if(S.done)result();
+    else{exam();T=setInterval(tick,1000);tick()}
+  }else home();
+})();
+</script>
+</body>
+</html>
